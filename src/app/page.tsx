@@ -639,6 +639,9 @@ export default function Home() {
           </span>
         </div>
       </header>
+      <p className="max-w-7xl mx-auto text-[11px] text-slate-500 leading-relaxed mb-8">
+        DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with Kalshi or Polymarket. Trade at your own risk.
+      </p>
 
       <div className="max-w-7xl mx-auto space-y-6">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#0c121e] border border-slate-800 p-2 rounded-lg">

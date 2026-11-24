@@ -26,6 +26,9 @@ export default function WeeksIndexPage() {
           results are settled from the box scores. Losses are posted with the wins — that is
           the whole point of an archive.
         </p>
+        <p className="text-[11px] text-slate-500 leading-relaxed mb-4">
+          DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with Kalshi or Polymarket. Trade at your own risk.
+        </p>
         <p className="text-sm text-slate-300 border border-slate-800 bg-slate-900/60 rounded px-4 py-3 mb-8">
           HISTORICAL RECORD: <span className="text-white font-bold">359-207 (63.4%)</span> | 2026
           RUN: <span className="text-white font-bold">46-44 (51.1%)</span> | SNIPER HIGH (W1-W10):{' '}
@@ -67,9 +70,7 @@ export default function WeeksIndexPage() {
         </div>
 
         <p className="text-[11px] text-slate-500 leading-relaxed mt-8">
-          MoneyFootball is an independent analytics terminal. Nothing on this site is financial
-          advice. Trading on prediction markets involves substantial risk of loss. Past model
-          performance does not guarantee future results. Not affiliated with Kalshi or Polymarket.
+          DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with Kalshi or Polymarket. Trade at your own risk.
         </p>
         <p className="text-sm mt-4">
           <a className="text-emerald-400 underline" href="/">

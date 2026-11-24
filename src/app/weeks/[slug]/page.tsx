@@ -213,6 +213,10 @@ export default function WeekArchivePage({ params }: { params: { slug: string } }
           {def.kind === 'board' ? w.boardIntro : w.resultsIntro}
         </p>
 
+        <p className="text-[11px] text-slate-500 leading-relaxed mb-6">
+          DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with Kalshi or Polymarket. Trade at your own risk.
+        </p>
+
         <RecordsBlock w={w} />
 
         {def.kind === 'board' ? <BoardTable w={w} /> : <ResultsTable w={w} />}
@@ -235,9 +239,7 @@ export default function WeekArchivePage({ params }: { params: { slug: string } }
           </a>
         </p>
         <p className="text-[11px] text-slate-500 leading-relaxed mt-8">
-          MoneyFootball is an independent analytics terminal. Nothing on this site is financial
-          advice. Trading on prediction markets involves substantial risk of loss. Past model
-          performance does not guarantee future results. Not affiliated with Kalshi or Polymarket.
+          DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with Kalshi or Polymarket. Trade at your own risk.
         </p>
       </div>
     </main>
