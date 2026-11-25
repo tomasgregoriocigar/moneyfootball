@@ -83,7 +83,6 @@ function RecordsBlock({ w }: { w: WeekArchive }) {
     <div className="border border-slate-800 bg-slate-900/60 rounded px-4 py-3 mb-6 text-sm text-slate-300 space-y-1">
       <p>{w.weekLine}</p>
       <p>{w.seasonLine}</p>
-      {w.allTimeLine && <p>{w.allTimeLine}</p>}
       {w.sniperLine && <p>{w.sniperLine}</p>}
     </div>
   );
@@ -214,7 +213,7 @@ export default function WeekArchivePage({ params }: { params: { slug: string } }
         </p>
 
         <p className="text-[11px] text-slate-500 leading-relaxed mb-6">
-          DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with Kalshi or Polymarket. Trade at your own risk.
+          DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. MoneyFootball is not affiliated with or endorsed by Kalshi or Polymarket. Links to Kalshi on this site are referral links, and MoneyFootball may earn a bonus when readers sign up and trade through them. Trade at your own risk.
         </p>
 
         <RecordsBlock w={w} />
@@ -239,7 +238,7 @@ export default function WeekArchivePage({ params }: { params: { slug: string } }
           </a>
         </p>
         <p className="text-[11px] text-slate-500 leading-relaxed mt-8">
-          DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with Kalshi or Polymarket. Trade at your own risk.
+          DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. MoneyFootball is not affiliated with or endorsed by Kalshi or Polymarket. Links to Kalshi on this site are referral links, and MoneyFootball may earn a bonus when readers sign up and trade through them. Trade at your own risk.
         </p>
       </div>
     </main>

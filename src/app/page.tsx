@@ -99,26 +99,11 @@ const DEFAULT_NEWSLETTER: NewsletterInfo = {
 
 function KpiCards({ perf }: { perf: any }) {
   return (
-    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-      <div className="bg-[#0b101a] border border-slate-800/80 rounded-lg p-5">
-        <span className="text-[11px] text-slate-400 uppercase tracking-wider block">ALL-TIME WIN RATE</span>
-        <div className="text-2xl font-black text-white mt-2">{perf.all_time_win_rate ?? '63.3%'}</div>
-        <div className="text-[11px] text-slate-400 mt-1">{perf.all_time_record ?? '356-206'} Across 562 Trades</div>
-      </div>
+    <div className="grid grid-cols-1 gap-4">
       <div className="bg-[#0b101a] border border-slate-800/80 rounded-lg p-5">
         <span className="text-[11px] text-slate-400 uppercase tracking-wider block">2026 IN-SEASON RUN</span>
         <div className="text-2xl font-black text-emerald-400 mt-2">{perf.season_record ?? '43-43'}</div>
         <div className="text-[11px] text-slate-400 mt-1">{perf.win_rate ?? '50.0%'} Win Rate (W1–W9)</div>
-      </div>
-      <div className="bg-[#0b101a] border border-slate-800/80 rounded-lg p-5">
-        <span className="text-[11px] text-slate-400 uppercase tracking-wider block">NET SETTLEMENT ROI</span>
-        <div className="text-2xl font-black text-emerald-300 mt-2">{perf.net_settlement_roi ?? '+26.1%'}</div>
-        <div className="text-[11px] text-emerald-500/80 mt-1">Post-Taker Fee Exchange Drag</div>
-      </div>
-      <div className="bg-[#0b101a] border border-slate-800/80 rounded-lg p-5">
-        <span className="text-[11px] text-slate-400 uppercase tracking-wider block">CLOSING LINE ALPHA (CLV)</span>
-        <div className="text-2xl font-black text-cyan-400 mt-2">{perf.closing_line_alpha ?? '+4.6¢'}</div>
-        <div className="text-[11px] text-slate-400 mt-1">{perf.closing_line_beat_rate ?? '82.4%'} Beat Market Close</div>
       </div>
     </div>
   );
@@ -292,12 +277,7 @@ function BoardTable({
                 {expandedRow === row.player && (
                   <tr className="bg-[#080d17]">
                     <td colSpan={9} className="p-4 border-b border-slate-800">
-                      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
-                        <div className="bg-slate-900/60 p-3 rounded border border-slate-800">
-                          <span className="text-[10px] text-slate-400 uppercase block">High-Value Touch (HVT) Share</span>
-                          <span className="text-white font-bold text-sm mt-1 block">82.4% Goal-to-Go Concentration</span>
-                          <span className="text-slate-400 text-[11px]">Primary snap share inside the 5-yard line.</span>
-                        </div>
+                      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
                         <div className="bg-slate-900/60 p-3 rounded border border-slate-800">
                           <span className="text-[10px] text-slate-400 uppercase block">Implied Pricing Discrepancy</span>
                           <span className={`${row.net_edge >= 0.05 ? 'text-emerald-400' : 'text-amber-400'} font-bold text-sm mt-1 block`}>
@@ -362,6 +342,9 @@ function ReferralSection({ referrals }: { referrals: ReferralInfo }) {
               Claim Kalshi bonus &rarr;
             </a>
           )}
+          <p className="text-[10px] text-slate-500 mt-3">
+            Referral link: MoneyFootball may earn a bonus when you sign up and trade through this link.
+          </p>
         </div>
         <div className="bg-slate-900/60 border border-slate-800 rounded-lg p-4">
           <div className="text-sm font-black text-white mb-1">
@@ -452,7 +435,7 @@ function MethodologySection() {
       <p className="text-[11px] text-slate-400 mb-4 leading-relaxed">
         The Touchdown Projection Index prices P(anytime TD) with a Poisson kernel anchored to Vegas implied team totals:
         λ team = (ITT − 1.25 × FG Exp) / 7, then λ player = λ team × weighted
-        high-value-touch shares, and P(TD ≥ 1) = 1 − e^(−λ). Weights below are calibrated on 562 settled contracts.
+        high-value-touch shares, and P(TD ≥ 1) = 1 − e^(−λ).
       </p>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
@@ -494,12 +477,7 @@ function MethodologySection() {
 
 function CalibrationSection({ perf }: { perf: any }) {
   return (
-    <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 bg-[#090d16] border border-slate-800/60 p-4 rounded-lg text-xs">
-      <div>
-        <div className="text-slate-400 text-[10px] uppercase">Brier Score Calibration</div>
-        <div className="text-emerald-400 font-bold mt-1 text-sm">{perf.brier_score ?? '0.182'}</div>
-        <div className="text-slate-500 text-[10px]">(Benchmark: {perf.brier_benchmark ?? '0.224'})</div>
-      </div>
+    <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 bg-[#090d16] border border-slate-800/60 p-4 rounded-lg text-xs">
       <div>
         <div className="text-slate-400 text-[10px] uppercase">Statistical Significance</div>
         <div className="text-white font-bold mt-1 text-sm">p &lt; 0.001</div>
@@ -525,12 +503,7 @@ function SettlementSection({ perf, sniperHit }: { perf: any; sniperHit: string }
       <h2 className="text-xs font-bold tracking-widest text-slate-200 uppercase mb-3">
         Settlement Record
       </h2>
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-xs">
-        <div className="bg-slate-900/60 p-3 rounded border border-slate-800">
-          <span className="text-[10px] text-slate-400 uppercase block">All-time (562 contracts)</span>
-          <span className="text-white font-black text-lg mt-1 block">{perf.all_time_record ?? '356-206'}</span>
-          <span className="text-slate-400 text-[11px]">{perf.all_time_win_rate ?? '63.3%'} win rate</span>
-        </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
         <div className="bg-slate-900/60 p-3 rounded border border-slate-800">
           <span className="text-[10px] text-slate-400 uppercase block">2026 season</span>
           <span className="text-emerald-400 font-black text-lg mt-1 block">{perf.season_record ?? '43-43'}</span>
@@ -543,9 +516,10 @@ function SettlementSection({ perf, sniperHit }: { perf: any; sniperHit: string }
         </div>
       </div>
       <p className="text-[11px] text-slate-500 mt-3 leading-relaxed">
-        Every published dislocation is tracked to settlement. Net settlement ROI of {perf.net_settlement_roi ?? '+26.1%'} is
-        measured post-taker-fee; closing line alpha of {perf.closing_line_alpha ?? '+4.6¢'} ({perf.closing_line_beat_rate ?? '82.4%'} beat
-        rate) confirms the model prices ahead of the market close.
+        Weeks 1 to 5 (24-14) are totals only. Pick-level records begin in Week 6.
+      </p>
+      <p className="text-[11px] text-slate-500 mt-3 leading-relaxed">
+        Every published dislocation is tracked to settlement.
       </p>
     </div>
   );
@@ -640,7 +614,7 @@ export default function Home() {
         </div>
       </header>
       <p className="max-w-7xl mx-auto text-[11px] text-slate-500 leading-relaxed mb-8">
-        DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with Kalshi or Polymarket. Trade at your own risk.
+        DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice. Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee future results. Prices shown are indicative and may differ from live market quotes. MoneyFootball is not affiliated with or endorsed by Kalshi or Polymarket. Links to Kalshi on this site are referral links, and MoneyFootball may earn a bonus when readers sign up and trade through them. Trade at your own risk.
       </p>
 
       <div className="max-w-7xl mx-auto space-y-6">
@@ -668,7 +642,7 @@ export default function Home() {
             </button>
           </div>
           <div className="text-xs px-3 py-1 font-semibold text-slate-300">
-            HISTORICAL RECORD: <span className="text-white font-bold">{perf.all_time_record ?? '356-206'} ({perf.all_time_win_rate ?? '63.3%'})</span> | 2026 RUN:{' '}
+            2026 RUN:{' '}
             <span className="text-emerald-400 font-bold">{perf.season_record ?? '43-43'} ({perf.win_rate ?? '50.0%'})</span>
           </div>
         </div>
@@ -735,8 +709,7 @@ export default function Home() {
         <p className="text-[11px] text-slate-500 leading-relaxed">
           DISCLAIMER — MoneyFootball is an independent analytics terminal. Nothing on this site is financial advice.
           Trading on prediction markets involves substantial risk of loss. Past model performance does not guarantee
-          future results. Prices shown are indicative and may differ from live market quotes. Not affiliated with
-          Kalshi or Polymarket. Trade at your own risk.
+          future results. Prices shown are indicative and may differ from live market quotes. MoneyFootball is not affiliated with or endorsed by Kalshi or Polymarket. Links to Kalshi on this site are referral links, and MoneyFootball may earn a bonus when readers sign up and trade through them. Trade at your own risk.
         </p>
       </footer>
     </main>

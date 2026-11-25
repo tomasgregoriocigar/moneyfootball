@@ -6,14 +6,7 @@
   "sniper_hit": "45.8% HIGH-confidence (W1-W10)",
   "performance": {
     "season_record": "46-44",
-    "win_rate": "51.1%",
-    "all_time_record": "359-207",
-    "all_time_win_rate": "63.4%",
-    "brier_score": "0.182",
-    "brier_benchmark": "0.224",
-    "closing_line_alpha": "+4.6¢",
-    "closing_line_beat_rate": "82.4%",
-    "net_settlement_roi": "+26.1%"
+    "win_rate": "51.1%"
   },
   "referrals": {
     "kalshi_headline": "New to Kalshi? Get $25 in bonus credit when you sign up through our link and trade $25.",
