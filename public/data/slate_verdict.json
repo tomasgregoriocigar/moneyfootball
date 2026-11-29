@@ -1,107 +1,15 @@
-{
-  "week_label": "WEEK 11",
-  "slate": "NFL 2026 Week 11 Main Slate",
-  "paywall_label": "WEEK 11 — FREE OPEN BETA",
-  "updated_at": "2026-11-21T20:20:10Z",
-  "sniper_hit": "45.8% HIGH-confidence (W1-W10)",
-  "performance": {
-    "season_record": "46-44",
-    "win_rate": "51.1%"
-  },
-  "referrals": {
-    "kalshi_headline": "New to Kalshi? Get $25 in bonus credit when you sign up through our link and trade $25.",
-    "kalshi_url": "https://kalshi.com/r/346071dd-bafa-4eca-93c2-13b1e0886a1a",
-    "polymarket_headline": "Polymarket US has no referral program, so there’s no signup bonus to share — but every board pick trades there.",
-    "polymarket_url": "https://polymarket.us/"
-  },
-  "newsletter": {
-    "headline": "The weekly TPI board and full settlement results by email — free for the 2026 season. Season record 46-44 (51.1%), with every result posted, wins and losses.",
-    "url": "https://toms-newsletter-75cd86.beehiiv.com/"
-  },
-  "targets": [
-    {
-      "player": "Jahmyr Gibbs",
-      "team": "DET",
-      "opponent": "TB",
-      "itt": 25.5,
-      "kalshi_price": 0.7,
-      "polymarket_price": null,
-      "model_fair_value": 0.844,
-      "model_fair_value_raw": 0.906,
-      "published_fair_value": 0.844,
-      "net_edge": 0.144,
-      "published_edge": 0.144,
-      "confidence": "HIGH",
-      "verdict": "BUY",
-      "status": "ACTIVE",
-      "kalshi_url": "https://kalshi.com/markets/kxnfltdprot/pro-football-touchdowns-protected/kxnfltdprot-26nov22tbdet?op_market_ticker=KXNFLTDPROT-26NOV22TBDET-DETJGIBBS0-1",
-      "itt_at_publish": 25.5,
-      "qb_status": "confirmed — Goff starting (Week 10 chest issue cleared; off the Week 11 injury report, full practice Thu and Fri)",
-      "outcome": null,
-      "closing_ask": null
-    },
-    {
-      "player": "Chuba Hubbard",
-      "team": "CAR",
-      "opponent": "BAL",
-      "itt": 23.0,
-      "kalshi_price": 0.56,
-      "polymarket_price": null,
-      "model_fair_value": 0.765,
-      "model_fair_value_raw": 0.853,
-      "published_fair_value": 0.765,
-      "net_edge": 0.205,
-      "published_edge": 0.205,
-      "confidence": "HIGH",
-      "verdict": "BUY",
-      "status": "ACTIVE",
-      "kalshi_url": "https://kalshi.com/markets/kxnfltdprot/pro-football-touchdowns-protected/kxnfltdprot-26nov22balcar?op_market_ticker=KXNFLTDPROT-26NOV22BALCAR-CARCHUBBARD30-1",
-      "itt_at_publish": 23.0,
-      "qb_status": "confirmed — Young starting (foot; full practice all week, no game designation); Hubbard himself cleared after a rest day Wed",
-      "outcome": null,
-      "closing_ask": null
-    },
-    {
-      "player": "Derrick Henry",
-      "team": "BAL",
-      "opponent": "CAR",
-      "itt": 20.5,
-      "kalshi_price": 0.57,
-      "polymarket_price": null,
-      "model_fair_value": 0.753,
-      "model_fair_value_raw": 0.832,
-      "published_fair_value": 0.753,
-      "net_edge": 0.183,
-      "published_edge": 0.183,
-      "confidence": "HIGH",
-      "verdict": "BUY",
-      "status": "ACTIVE",
-      "kalshi_url": "https://kalshi.com/markets/kxnfltdprot/pro-football-touchdowns-protected/kxnfltdprot-26nov22balcar?op_market_ticker=KXNFLTDPROT-26NOV22BALCAR-BALDHENRY22-1",
-      "itt_at_publish": 20.5,
-      "qb_status": "flagged — Brissett starting at QB; Jackson on IR (right thumb surgery Nov 1) and Huntley also out; Henry himself is not on the injury report",
-      "outcome": null,
-      "closing_ask": null
-    },
-    {
-      "player": "Tony Pollard",
-      "team": "TEN",
-      "opponent": "DAL",
-      "itt": 23.25,
-      "kalshi_price": 0.56,
-      "polymarket_price": null,
-      "model_fair_value": 0.753,
-      "model_fair_value_raw": 0.835,
-      "published_fair_value": 0.753,
-      "net_edge": 0.193,
-      "published_edge": 0.193,
-      "confidence": "HIGH",
-      "verdict": "BUY",
-      "status": "ACTIVE",
-      "kalshi_url": "https://kalshi.com/markets/kxnfltdprot/pro-football-touchdowns-protected/kxnfltdprot-26nov22tendal?op_market_ticker=KXNFLTDPROT-26NOV22TENDAL-TENTPOLLARD20-1",
-      "itt_at_publish": 23.25,
-      "qb_status": "confirmed — Ward starting (not on the Week 11 injury report); Pollard full practice Fri after a rest day Thu",
-      "outcome": null,
-      "closing_ask": null
-    }
-  ]
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyFootball</title>
+<meta name="description" content="MoneyFootball no longer publishes picks. For NFL rules explained, visit asktitofootball.com.">
+</head>
+<body>
+<main>
+<h1>MoneyFootball</h1>
+<p>MoneyFootball no longer publishes picks. For NFL rules explained, visit <a href="https://asktitofootball.com">asktitofootball.com</a>.</p>
+</main>
+</body>
+</html>
